@@ -36,14 +36,18 @@ subject to Ax = b
 
 ## Citation
 
-- Di Hou, Tianyun Tang, Kim-Chuan Toh, **RiNNAL+: a Riemannian ALM solver for SDP-RLT relaxations of mixed-binary quadratic programs,** [arXiv:2507.13776]([https://arxiv.org/abs/2507.13776])
+- Di Hou, Tianyun Tang, and Kim-Chuan Toh. **RiNNAL+: a Riemannian ALM Solver for SDP-RLT Relaxations of Mixed-Binary Quadratic Programs**. *Mathematical Programming Computation*, 18(3), 679–735 (2026). [DOI: 10.1007/s12532-026-00303-8](https://doi.org/10.1007/s12532-026-00303-8) · [arXiv:2507.13776](https://arxiv.org/abs/2507.13776)
 
 ```bibtex
-@article{hou2025rinnal+,
-  title={RiNNAL+: a Riemannian ALM solver for SDP-RLT relaxations of mixed-binary quadratic programs},
-  author={Hou, Di and Tang, Tianyun and Toh, Kim-Chuan},
-  journal={arXiv preprint arXiv:2507.13776},
-  year={2025}
+@article{hou2026rinnalplus,
+  author  = {Hou, Di and Tang, Tianyun and Toh, Kim-Chuan},
+  title   = {{RiNNAL+}: a {Riemannian} {ALM} Solver for {SDP}-{RLT} Relaxations of Mixed-Binary Quadratic Programs},
+  journal = {Mathematical Programming Computation},
+  year    = {2026},
+  volume  = {18},
+  number  = {3},
+  pages   = {679--735},
+  doi     = {10.1007/s12532-026-00303-8}
 }
 ```
 
